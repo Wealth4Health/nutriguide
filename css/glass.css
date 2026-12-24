@@ -1,0 +1,62 @@
+:root{--ink:#133c33;--green:#11684e;--cream:#f8faf4;--muted:#465f58;--line:#d6e5db;scroll-padding-top:96px}
+body{background:radial-gradient(ellipse 45% 520px at 79% 255px,#c7e8cc,transparent),radial-gradient(ellipse 55% 450px at 0 590px,#ffe8cc88,transparent),var(--cream);overflow-wrap:anywhere}
+#site-header{position:sticky;top:0;z-index:100}
+.site-header,.paths a,.hub-choice,.start-card,.team-card,.swap-card{background:#ffffffad;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);border:1px solid #fff;box-shadow:0 9px 30px #1845320b}
+.site-header{border-width:0 0 1px}
+.brand{letter-spacing:-.04em;font-size:1.35rem;gap:8px}
+.brand-mark{border-radius:50%;background:var(--green)}
+.header-inner{max-width:1160px}
+.nav-dropdown-menu{right:0;left:auto}
+.site-nav .plan-link,.landing .plan-link{display:inline-flex;align-items:center;gap:18px;border-radius:50px;background:var(--green);color:white;padding:11px 21px;text-decoration:none;font-weight:650}
+.site-nav .plan-link{margin-left:14px}
+.plan-link span{font-size:22px;line-height:1}
+.welcome{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:38px 0 30px}
+.welcome img{width:100%;max-height:424px;filter:drop-shadow(0 18px 14px #3a652526)}
+.welcome h1{font:500 clamp(72px,7.6vw,108px)/.94 Georgia,serif;letter-spacing:-.065em;margin:18px 0 22px}
+.welcome em{color:var(--green)}
+.welcome p{font-size:1.15rem;max-width:465px;color:var(--muted);margin:0 0 26px}
+.explore{margin-left:22px;font-weight:650;text-decoration:none}
+.explore:hover{text-decoration:underline}
+#guides{padding:12px 0 76px}
+#guides h2{font:500 clamp(30px,3vw,42px)/1.12 Georgia,serif;letter-spacing:-.035em;margin:0 0 23px}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.paths a{position:relative;padding:26px;border-radius:26px;text-decoration:none;color:var(--ink)}
+.paths span{display:grid;place-items:center;width:54px;height:54px;border-radius:18px;background:#d4eee0;color:#156445}
+.paths a:nth-child(2) span{background:#ffe4cb;color:#994220}
+.paths a:last-child span{background:#e7e2fa;color:#614498}
+.paths a:after{content:'↗';position:absolute;right:26px;top:24px;font-size:23px;transition:transform .22s}
+.paths h3{font-size:1.36rem;letter-spacing:-.035em;line-height:1.25;margin:20px 0 9px}
+.paths p{margin:0;color:var(--muted);line-height:1.55}
+.hub-hero,.topic-hero{background:transparent}
+.paths a,.plan-link,.btn,.site-nav a,.menu-btn,.paths span{transition:transform .22s,background-color .22s,box-shadow .22s}
+:focus-visible{outline:3px solid #bd5a23;outline-offset:4px}
+@media(hover:hover){
+.paths a:hover,.hub-choice:hover,.plan-link:hover{transform:translateY(-4px);box-shadow:0 16px 32px #164d341a}
+.paths a:hover:after{transform:translate(4px,-4px)}
+.paths a:hover span{transform:rotate(-7deg)}
+.site-nav .plan-link:hover,.landing .plan-link:hover{background:#094832;color:white}
+}
+.paths a:active,.btn:active,.plan-link:active{transform:scale(.98)}
+@media(max-width:900px){
+.site-nav{top:calc(100% + 5px);max-height:78dvh;overflow:auto}
+.site-nav .plan-link{margin:0;justify-content:center}
+.menu-btn,.site-nav a,.nav-dropdown summary{min-height:44px}
+input,select,textarea{font-size:16px;max-width:100%}
+.paths{gap:12px}.paths a{padding:18px}.paths h3{font-size:1.16rem}
+}
+@media(max-width:740px){
+.welcome,.paths,.hub-choice-grid,.hub-choice-grid.three{grid-template-columns:1fr}
+.welcome{text-align:center;padding:34px 0 12px}
+.welcome img{height:clamp(156px,46vw,242px);margin:20px auto 0;object-fit:contain}
+.welcome h1{font-size:clamp(54px,15vw,76px);margin:12px 0 16px}
+.welcome p{font-size:1rem;margin:0 auto 20px}
+.landing .plan-link,.explore{font-size:.9rem}
+.landing .plan-link{padding:12px 15px;gap:7px}
+.explore{margin-left:9px}
+.paths a{padding-left:78px}.paths span{position:absolute;left:15px;top:16px;width:48px;height:48px}
+.paths a:after{top:12px;right:16px}.paths h3{margin:0 20px 6px 0}.paths p{font-size:.94rem}
+.header-inner{min-height:64px}
+#guides h2{margin-bottom:16px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{#site-header{display:none}}
